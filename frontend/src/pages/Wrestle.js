@@ -3,6 +3,7 @@ import './Wrestle.css';
 import { IMAGES_CDN, IMAGE_VERSION } from '../config';
 
 const MAX_GUESSES = 10;
+const FALLBACK_IMAGE = 'https://static.wikia.nocookie.net/cjdm-wrestling/images/0/0a/Vacant_Superstar.png';
 
 function puzzleId() {
   const date = new Date();
@@ -80,7 +81,11 @@ function GuessRow({ guess, answer }) {
         src={wrestlerImage(guess)}
         alt=""
         className="wrestle-guess-image"
-        onError={event => { event.currentTarget.style.visibility = 'hidden'; }}
+        onError={event => {
+          if (event.currentTarget.dataset.fallbackApplied) return;
+          event.currentTarget.dataset.fallbackApplied = 'true';
+          event.currentTarget.src = FALLBACK_IMAGE;
+        }}
       />
       <span>{guess.name}</span>
     </div>
@@ -213,7 +218,16 @@ export default function Wrestle() {
         {!finished && <div className="wrestle-search-wrap">
           <input value={query} onChange={event => setQuery(event.target.value)} placeholder="Type a guess here…" aria-label="Guess a wrestler" autoFocus />
           {suggestions.length > 0 && <div className="wrestle-suggestions">{suggestions.map(entity => <button key={entity.id} onClick={() => chooseGuess(entity)}>
-            <img src={wrestlerImage(entity)} alt="" className="wrestle-suggestion-image" onError={event => { event.currentTarget.style.visibility = 'hidden'; }} />
+            <img
+              src={wrestlerImage(entity)}
+              alt=""
+              className="wrestle-suggestion-image"
+              onError={event => {
+                if (event.currentTarget.dataset.fallbackApplied) return;
+                event.currentTarget.dataset.fallbackApplied = 'true';
+                event.currentTarget.src = FALLBACK_IMAGE;
+              }}
+            />
             <span className="wrestle-suggestion-name">{entity.name}</span>
             <small>{entity.entityType}</small>
           </button>)}</div>}

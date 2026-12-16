@@ -5528,7 +5528,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1972,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "RicFlair.png"
   },
@@ -5550,7 +5550,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
     "imageURL": "SteveAustin.png"
   },
@@ -5594,7 +5594,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1996,
-    "debutPromotion": "United States Wrestling Association",
+    "debutPromotion": "USWA",
     "activeStatus": "Inactive",
     "imageURL": "TheRock.png"
   },
@@ -5605,7 +5605,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1960,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "HarleyRace.png"
   },
@@ -5616,9 +5616,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1967,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "DustyRhodes.png"
   },
   {
     "id": "shawn-michaels",
@@ -5629,7 +5629,7 @@
     "debutYear": 1984,
     "debutPromotion": "Texas All-Star Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "ShawnMichaels.png"
   },
   {
     "id": "bret-hart",
@@ -5640,7 +5640,7 @@
     "debutYear": 1976,
     "debutPromotion": "Stampede Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "BretHart.png"
   },
   {
     "id": "the-undertaker",
@@ -5649,9 +5649,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "TheUndertaker.png"
   },
   {
     "id": "antonio-inoki",
@@ -5662,7 +5662,7 @@
     "debutYear": 1960,
     "debutPromotion": "Japan Pro Wrestling Alliance",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "AntonioInoki.webp"
   },
   {
     "id": "john-cena",
@@ -5671,9 +5671,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1999,
-    "debutPromotion": "Ultimate Pro Wrestling",
+    "debutPromotion": "UPW",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "JohnCenaWWE.webp"
   },
   {
     "id": "triple-h",
@@ -5682,9 +5682,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1992,
-    "debutPromotion": "Kowalski's Killer Kowalski's School",
+    "debutPromotion": "IWF",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "HHH.png"
   },
   {
     "id": "randy-savage",
@@ -5695,7 +5695,7 @@
     "debutYear": 1973,
     "debutPromotion": "International Championship Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "RandySavage.png"
   },
   {
     "id": "terry-funk",
@@ -5715,7 +5715,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1981,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5770,7 +5770,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1973,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5781,7 +5781,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1998,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5803,7 +5803,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "Continental Championship Wrestling",
+    "debutPromotion": "CCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5814,7 +5814,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1984,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5825,7 +5825,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5836,7 +5836,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5847,7 +5847,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "Consejo Mundial de Lucha Libre",
+    "debutPromotion": "CMLL",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5869,7 +5869,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1988,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5891,7 +5891,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1980,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5902,7 +5902,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1984,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5935,7 +5935,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5946,7 +5946,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 2000,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5979,7 +5979,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5990,7 +5990,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1974,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6001,7 +6001,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1997,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6023,7 +6023,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1982,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6045,7 +6045,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1999,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6056,7 +6056,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1995,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6067,7 +6067,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6089,7 +6089,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6133,7 +6133,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1979,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6144,7 +6144,7 @@
     "gender": "Male",
     "country": "Iran",
     "debutYear": 1972,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6166,7 +6166,7 @@
     "gender": "Male",
     "country": "England",
     "debutYear": 1984,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6177,7 +6177,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6199,7 +6199,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6210,7 +6210,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6221,7 +6221,7 @@
     "gender": "Male",
     "country": "Mexico",
     "debutYear": 1987,
-    "debutPromotion": "Asistencia Asesoría y Administración",
+    "debutPromotion": "AAA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6243,7 +6243,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6265,7 +6265,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6276,7 +6276,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1972,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "WA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6287,7 +6287,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6298,7 +6298,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6331,7 +6331,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6364,7 +6364,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6386,7 +6386,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6408,7 +6408,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1990,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6430,7 +6430,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1990,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6485,7 +6485,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1994,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6529,7 +6529,7 @@
     "gender": "Male",
     "country": "Tonga",
     "debutYear": 1974,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6584,7 +6584,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1994,
-    "debutPromotion": "United States Wrestling Association",
+    "debutPromotion": "ECW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6595,7 +6595,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "World Organization Of Wrestling",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6606,7 +6606,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "Bay Area Wrestling",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6628,7 +6628,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6639,7 +6639,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1996,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },

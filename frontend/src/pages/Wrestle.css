@@ -44,7 +44,7 @@
 .wrestle-rows { display: grid; gap: 1rem; }
 .wrestle-guess-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: .55rem; align-items: stretch; }
 .wrestle-guess-name, .wrestle-tile { display: flex; flex-direction: column; justify-content: center; min-height: 75px; padding: .55rem; border-radius: 12px; background: #555; color: white; }
-.wrestle-guess-name { grid-column: 1 / -1; min-height: 42px; background: transparent; color: var(--text); font-weight: 700; border: 0; flex-direction: row; align-items: center; gap: .7rem; }
+.wrestle-guess-name { grid-column: 1 / -1; min-height: 42px; background: transparent; color: var(--text); font-weight: 700; border: 0; flex-direction: row; align-items: center; justify-content: flex-start; gap: .7rem; }
 .wrestle-guess-row + .wrestle-guess-row { border-top: 1px solid var(--border-color); padding-top: 1rem; }
 .wrestle-guess-image { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border-color); background: #ddd; }
 .wrestle-tile { font-size: .78rem; }
