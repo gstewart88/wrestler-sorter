@@ -9,6 +9,7 @@ import Promotions from './pages/Promotions';
 import CompanyRoster from './pages/CompanyRoster';
 import MatchesPage from './pages/MatchesPage';
 import MatchDetail from './pages/MatchDetail';
+import Wrestle from './pages/Wrestle';
 import './App.css';
 
 export default function App() {
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/company/:slug" element={<CompanyRoster />} />
           <Route path="/matches" element={<MatchesPage />} />
           <Route path="/matches/:id" element={<MatchDetail />} />
+          <Route path="/wrestle" element={<Wrestle />} />
         </Routes>
       </main>
     </Container>

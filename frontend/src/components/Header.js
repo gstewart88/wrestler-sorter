@@ -47,6 +47,7 @@ export default function Header() {
         <Link to="/" className="nav-link" onClick={handleHomeClick}>Home</Link>
         <Link to="/promotions" className="nav-link">Promotions</Link>
         <Link to="/matches" className="nav-link">Matches</Link>
+        <Link to="/wrestle" className="nav-link">Wrestle</Link>
         <span className="dot" aria-hidden="true" />
       </nav>
     </div>

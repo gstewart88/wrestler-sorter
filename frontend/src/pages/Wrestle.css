@@ -1,0 +1,66 @@
+.wrestle-page { min-height: calc(100vh - var(--app-header-height, 0px)); padding: 3.5rem 1rem 5rem; background: var(--bg-page); color: var(--text); }
+.wrestle-shell { max-width: 1060px; margin: 0 auto; text-align: center; }
+.wrestle-eyebrow { margin: 0 0 .4rem; color: #777; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; }
+.wrestle-title-wrap { position: relative; display: flex; align-items: center; justify-content: center; min-height: 5rem; margin: 0 0 2rem; overflow: hidden; }
+.wrestle-title-wrap::before { content: ''; position: absolute; z-index: 0; left: 3%; right: 3%; height: 3px; border-radius: 999px; background: #c62828; opacity: .9; box-shadow: 0 -1.15rem 0 #c62828, 0 1.15rem 0 #c62828; }
+.wrestle-shell h1 { position: relative; z-index: 1; margin: 0; padding: 0 .8rem; background: var(--bg-page); font-size: clamp(2.2rem, 6vw, 4rem); font-weight: 800; }
+.wrestle-turnbuckle { position: absolute; z-index: 2; display: flex; flex-direction: column; justify-content: space-around; width: .85rem; height: 4.35rem; padding: .18rem 0; border-radius: .3rem; background: #555; box-shadow: 0 0 0 2px var(--bg-page), 0 2px 5px rgba(0,0,0,.25); }
+.wrestle-turnbuckle-left { left: 2%; }
+.wrestle-turnbuckle-right { right: 2%; }
+.wrestle-turnbuckle i { display: block; width: 1.45rem; height: .42rem; margin-left: -.3rem; border-radius: 999px; background: #777; box-shadow: inset 0 1px rgba(255,255,255,.35); }
+.wrestle-intro { margin: 2rem auto 4rem; }
+.wrestle-subtitle { margin: 0 0 2rem; font-size: 1.15rem; }
+.wrestle-week-calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: .375rem; max-width: 465px; margin: 1.5rem auto 1.7rem; padding-top: .6rem; border-top: 2px solid #3f416c; }
+.wrestle-week-day { display: flex; flex-direction: column; gap: .25rem; align-items: center; justify-content: center; min-height: 74px; padding: .5rem .25rem; border: 0; border-radius: 9px; font-size: .75rem; font-weight: 700; }
+.wrestle-week-day strong { font-size: 1.25rem; }
+.wrestle-week-day.is-enabled { background: #444677; color: white; cursor: pointer; }
+.wrestle-week-day.is-disabled { background: transparent; color: #73798a; }
+.wrestle-previous-button { display: flex; align-items: center; justify-content: center; gap: .8rem; width: fit-content; margin: 0 auto; padding: .75rem 2.75rem; border: 0; border-radius: 12px; background: #fddb3a; color: #111; font-size: 1.1rem; font-weight: 700; cursor: pointer; }
+.wrestle-previous-button span { font-size: 2rem; line-height: 1; }
+.wrestle-archive { max-width: 900px; margin: 0 auto; }
+.wrestle-archive-title { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1.5rem; }
+.wrestle-archive-title h2 { margin: 0; font-size: clamp(1.5rem, 3.75vw, 2.25rem); }
+.wrestle-archive-title button { border: 0; background: transparent; color: var(--text); font-size: 2.25rem; line-height: 1; cursor: pointer; }
+.wrestle-archive-heading { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2.5rem; font-size: 1.7rem; }
+.wrestle-archive-heading button { border: 0; background: transparent; color: var(--text); font-size: 2.5rem; cursor: default; }
+.wrestle-archive-heading button:disabled { opacity: .45; }
+.wrestle-month-calendar { display: grid; grid-template-columns: repeat(7, 1fr); width: 50%; margin-left: auto; margin-right: auto; gap: .8rem .375rem; align-items: center; }
+.wrestle-weekdays { margin-bottom: 1.1rem; font-size: .95rem; font-weight: 700; text-decoration: underline dotted; text-underline-offset: .25rem; }
+.wrestle-month-calendar button { justify-self: center; width: 50%; min-height: 2.25rem; border: 0; background: transparent; color: var(--text); font-size: 1.2rem; font-weight: 600; }
+.wrestle-month-calendar button.is-enabled { cursor: pointer; }
+.wrestle-month-calendar button.is-disabled { color: #777d8e; }
+.wrestle-month-calendar button.is-selected { color: #0798ed; text-decoration: underline; }
+.wrestle-play, .wrestle-search-wrap button { border: 0; border-radius: 12px; padding: .75rem 2.75rem; background: #fddb3a; color: #111; font-size: 1.1rem; font-weight: 700; cursor: pointer; }
+.wrestle-game-top { position: relative; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 1.2rem; font-weight: 700; }
+.wrestle-game-back { position: absolute; left: 0; border: 0; background: transparent; color: var(--text); font-size: 2.2rem; line-height: 1; cursor: pointer; }
+.wrestle-search-wrap { position: relative; max-width: 620px; margin: 0 auto 2rem; }
+.wrestle-search-wrap input { width: 100%; padding: 1rem 1.3rem; border: 1px solid #bbb; border-radius: 16px; font-size: 1.2rem; background: var(--bg-surface); color: var(--text); }
+.wrestle-suggestions { position: absolute; z-index: 2; left: 0; right: 0; top: calc(100% + 6px); overflow: hidden; border-radius: 12px; background: var(--bg-surface); border: 1px solid var(--border-color); box-shadow: 0 10px 25px rgba(0,0,0,.2); }
+.wrestle-suggestions button { display: flex; align-items: center; gap: .7rem; width: 100%; padding: .55rem 1rem; border-radius: 0; background: transparent; color: var(--text); text-align: left; font-size: 1rem; }
+.wrestle-suggestion-image { width: 72px; height: 72px; flex: 0 0 72px; border-radius: 50%; object-fit: cover; border: 1px solid var(--border-color); background: #ddd; }
+.wrestle-suggestion-name { flex: 1; }
+.wrestle-suggestions button:hover { background: rgba(253,219,58,.22); }
+.wrestle-suggestions small { color: #888; }
+.wrestle-rows { display: grid; gap: 1rem; }
+.wrestle-guess-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: .55rem; align-items: stretch; }
+.wrestle-guess-name, .wrestle-tile { display: flex; flex-direction: column; justify-content: center; min-height: 75px; padding: .55rem; border-radius: 12px; background: #555; color: white; }
+.wrestle-guess-name { grid-column: 1 / -1; min-height: 42px; background: transparent; color: var(--text); font-weight: 700; border: 0; flex-direction: row; align-items: center; gap: .7rem; }
+.wrestle-guess-row + .wrestle-guess-row { border-top: 1px solid var(--border-color); padding-top: 1rem; }
+.wrestle-guess-image { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border-color); background: #ddd; }
+.wrestle-tile { font-size: .78rem; }
+.wrestle-tile span { opacity: .8; }
+.wrestle-tile strong { margin-top: .25rem; font-size: .95rem; }
+.wrestle-country-tile strong { margin-top: .1rem; }
+.wrestle-country-flag { font-size: 2rem; line-height: 1; opacity: 1 !important; }
+.wrestle-tile.is-match { background: #42a866; }
+.wrestle-tile.is-miss { background: #666; }
+.wrestle-result { display: flex; flex-direction: column; gap: .35rem; margin: 1rem auto 1.5rem; padding: 1rem; border-radius: 14px; background: #42a866; color: white; }
+.wrestle-result.lost { background: #666; }
+.wrestle-legend { display: flex; justify-content: center; gap: 1rem; margin: 2rem auto 0; }
+.wrestle-legend-item { min-width: 120px; padding: .7rem 1.2rem; border: 2px solid rgba(255,255,255,.2); border-radius: 10px; color: white; font-size: .95rem; font-weight: 700; box-shadow: inset 0 1px rgba(255,255,255,.15); }
+.wrestle-legend-item.no-match { background: #666; }
+.wrestle-legend-item.close { background: #d7b82f; }
+.wrestle-legend-item.match { background: #42a866; }
+.wrestle-help, .wrestle-error { color: #777; }
+@media (max-width: 520px) { .wrestle-legend { gap: .5rem; } .wrestle-legend-item { min-width: 0; padding: .65rem .7rem; font-size: .8rem; } .wrestle-week-calendar { gap: .25rem; } .wrestle-week-day { min-height: 62px; font-size: .65rem; } .wrestle-week-day strong { font-size: 1rem; } .wrestle-month-calendar { width: 100%; gap: .75rem .25rem; } .wrestle-month-calendar button { font-size: .95rem; } }
+@media (max-width: 520px) { .wrestle-page { padding-top: 2rem; } .wrestle-tile { min-height: 70px; font-size: .7rem; } .wrestle-tile strong { font-size: .8rem; } }
