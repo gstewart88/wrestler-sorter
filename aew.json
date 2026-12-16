@@ -56,6 +56,12 @@
     "bio":""
   },
   {
+    "name": "Drew Kasper",
+    "company": "AEW",
+    "imageURL": "BrutusCreedWWE.webp",
+    "division": "Men's"
+  },
+  {
     "name": "Bryan Danielson",
     "company": "AEW",
     "imageURL": "BryanDanielsonAEW.webp",
@@ -227,6 +233,12 @@
     "imageURL": "JackPerryAEW.webp",
     "division": "Men's",
     "bio":""
+  },
+  {
+    "name": "Jacob Kasper",
+    "company": "AEW",
+    "imageURL": "JuliusCreedWWE.webp",
+    "division": "Men's"
   },
   {
     "name": "Jay Lethal",
@@ -819,7 +831,7 @@
   {
     "name": "Persephone",
     "company": "AEW",
-    "imageURL": "PersephoneAEW.webp",
+    "imageURL": "PersephoneCMLL.webp",
     "division": "Women's",
     "bio":""
   },
