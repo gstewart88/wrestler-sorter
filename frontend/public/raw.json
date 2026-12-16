@@ -44,12 +44,6 @@
     "division": "Men's"
   },
   {
-    "name": "Brutus Creed",
-    "company": "Raw",
-    "imageURL": "BrutusCreedWWE.webp",
-    "division": "Men's"
-  },
-  {
     "name": "Chad Gable",
     "company": "Raw",
     "imageURL": "ChadGableWWE.webp",
@@ -131,12 +125,6 @@
     "name": "Joe Hendry",
     "company": "Raw",
     "imageURL": "JoeHendryTNA.webp",
-    "division": "Men's"
-  },
-  {
-    "name": "Julius Creed",
-    "company": "Raw",
-    "imageURL": "JuliusCreedWWE.webp",
     "division": "Men's"
   },
   {
