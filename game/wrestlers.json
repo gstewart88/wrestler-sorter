@@ -5528,9 +5528,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1972,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "RicFlair.png"
   },
   {
     "id": "hulk-hogan",
@@ -5541,7 +5541,7 @@
     "debutYear": 1977,
     "debutPromotion": "Championship Wrestling from Florida",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "HulkHogan.png"
   },
   {
     "id": "stone-cold-steve-austin",
@@ -5550,9 +5550,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "SteveAustin.png"
   },
   {
     "id": "lou-thesz",
@@ -5563,7 +5563,7 @@
     "debutYear": 1932,
     "debutPromotion": "St. Louis Wrestling Club",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "LouThesz.png"
   },
   {
     "id": "andre-the-giant",
@@ -5574,7 +5574,7 @@
     "debutYear": 1964,
     "debutPromotion": "International Wrestling Enterprise",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "Andre.webp"
   },
   {
     "id": "bruno-sammartino",
@@ -5585,7 +5585,7 @@
     "debutYear": 1959,
     "debutPromotion": "International Professional Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "BrunoSammartino.png"
   },
   {
     "id": "the-rock",
@@ -5594,9 +5594,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1996,
-    "debutPromotion": "United States Wrestling Association",
+    "debutPromotion": "USWA",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "TheRock.png"
   },
   {
     "id": "harley-race",
@@ -5605,9 +5605,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1960,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "HarleyRace.png"
   },
   {
     "id": "dusty-rhodes",
@@ -5616,9 +5616,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1967,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "DustyRhodes.png"
   },
   {
     "id": "shawn-michaels",
@@ -5629,7 +5629,7 @@
     "debutYear": 1984,
     "debutPromotion": "Texas All-Star Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "ShawnMichaels.png"
   },
   {
     "id": "bret-hart",
@@ -5640,7 +5640,7 @@
     "debutYear": 1976,
     "debutPromotion": "Stampede Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "BretHart.png"
   },
   {
     "id": "the-undertaker",
@@ -5649,9 +5649,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "TheUndertaker.png"
   },
   {
     "id": "antonio-inoki",
@@ -5662,7 +5662,7 @@
     "debutYear": 1960,
     "debutPromotion": "Japan Pro Wrestling Alliance",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "AntonioInoki.webp"
   },
   {
     "id": "john-cena",
@@ -5671,9 +5671,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1999,
-    "debutPromotion": "Ultimate Pro Wrestling",
+    "debutPromotion": "UPW",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "JohnCenaWWE.webp"
   },
   {
     "id": "triple-h",
@@ -5682,9 +5682,9 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1992,
-    "debutPromotion": "Kowalski's Killer Kowalski's School",
+    "debutPromotion": "IWF",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "HHH.png"
   },
   {
     "id": "randy-savage",
@@ -5695,7 +5695,7 @@
     "debutYear": 1973,
     "debutPromotion": "International Championship Wrestling",
     "activeStatus": "Inactive",
-    "imageURL": "Unknown"
+    "imageURL": "RandySavage.png"
   },
   {
     "id": "terry-funk",
@@ -5715,7 +5715,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1981,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5770,7 +5770,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1973,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5781,7 +5781,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1998,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5803,7 +5803,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "Continental Championship Wrestling",
+    "debutPromotion": "CCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5814,7 +5814,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1984,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5825,7 +5825,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5836,7 +5836,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5847,7 +5847,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "Consejo Mundial de Lucha Libre",
+    "debutPromotion": "CMLL",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5869,7 +5869,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1988,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5891,7 +5891,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1980,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5902,7 +5902,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1984,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5935,7 +5935,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "World Class Championship Wrestling",
+    "debutPromotion": "WCCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5946,7 +5946,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 2000,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5979,7 +5979,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -5990,7 +5990,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1974,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6001,7 +6001,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1997,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6023,7 +6023,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1982,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6045,7 +6045,7 @@
     "gender": "Male",
     "country": "Japan",
     "debutYear": 1999,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6056,7 +6056,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1995,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6067,7 +6067,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6089,7 +6089,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6133,7 +6133,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1979,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6144,7 +6144,7 @@
     "gender": "Male",
     "country": "Iran",
     "debutYear": 1972,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6166,7 +6166,7 @@
     "gender": "Male",
     "country": "England",
     "debutYear": 1984,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6177,7 +6177,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "All Japan Pro Wrestling",
+    "debutPromotion": "AJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6199,7 +6199,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "American Wrestling Association",
+    "debutPromotion": "AWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6210,7 +6210,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6221,7 +6221,7 @@
     "gender": "Male",
     "country": "Mexico",
     "debutYear": 1987,
-    "debutPromotion": "Asistencia Asesoría y Administración",
+    "debutPromotion": "AAA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6243,7 +6243,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6265,7 +6265,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6276,7 +6276,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1972,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "WA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6287,7 +6287,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1985,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6298,7 +6298,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1984,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6331,7 +6331,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6364,7 +6364,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6386,7 +6386,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6408,7 +6408,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1990,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6430,7 +6430,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1990,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6485,7 +6485,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1994,
-    "debutPromotion": "World Championship Wrestling",
+    "debutPromotion": "WCW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6529,7 +6529,7 @@
     "gender": "Male",
     "country": "Tonga",
     "debutYear": 1974,
-    "debutPromotion": "New Japan Pro-Wrestling",
+    "debutPromotion": "NJPW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6584,7 +6584,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1994,
-    "debutPromotion": "United States Wrestling Association",
+    "debutPromotion": "ECW",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6595,7 +6595,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "World Organization Of Wrestling",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6606,7 +6606,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "Bay Area Wrestling",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6628,7 +6628,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1986,
-    "debutPromotion": "National Wrestling Alliance",
+    "debutPromotion": "NWA",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6639,7 +6639,7 @@
     "gender": "Male",
     "country": "United States",
     "debutYear": 1996,
-    "debutPromotion": "World Wrestling Federation",
+    "debutPromotion": "WWF",
     "activeStatus": "Inactive",
     "imageURL": "Unknown"
   },
@@ -6696,7 +6696,7 @@
   {
     "id": "jurassic-express",
     "name": "Jurassic Express",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2019,
@@ -6756,7 +6756,7 @@
   {
     "id": "mxm-collection",
     "name": "MxM Collection",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2022,
@@ -6789,7 +6789,7 @@
   {
     "id": "divine-dominion",
     "name": "Divine Dominion",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "United States",
     "debutYear": 2026,
@@ -6805,7 +6805,7 @@
   {
     "id": "brodido",
     "name": "Brodido",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2025,
@@ -6877,7 +6877,7 @@
   {
     "id": "the-road-warriors",
     "name": "The Road Warriors",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
@@ -7057,7 +7057,7 @@
   {
     "id": "the-golden-lovers",
     "name": "The Golden Lovers",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "Japan",
     "debutYear": 2008,
@@ -7073,7 +7073,7 @@
   {
     "id": "the-butcher-and-the-blade",
     "name": "The Butcher and The Blade",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2019,
@@ -7110,7 +7110,7 @@
   {
     "id": "aussie-open",
     "name": "Aussie Open",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "Australia",
     "debutYear": 2017,
@@ -7150,7 +7150,7 @@
   {
     "id": "dem-boys",
     "name": "Dem Boys",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2002,
@@ -7166,7 +7166,7 @@
   {
     "id": "the-young-bucks",
     "name": "The Young Bucks",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2008,
@@ -7182,7 +7182,7 @@
   {
     "id": "the-acclaimed",
     "name": "The Acclaimed",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2020,
@@ -7199,7 +7199,7 @@
   {
     "id": "time-splitters",
     "name": "Time Splitters",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "Japan",
     "debutYear": 2014,
@@ -7215,7 +7215,7 @@
   {
     "id": "best-friends",
     "name": "Best Friends",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Mixed",
     "country": "United States",
     "debutYear": 2017,
@@ -7270,7 +7270,7 @@
   {
     "id": "the-lucha-bros",
     "name": "The Lucha Bros",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "Mexico",
     "debutYear": 2016,
@@ -7286,7 +7286,7 @@
   {
     "id": "the-new-age-outlaws",
     "name": "The New Age Outlaws",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1997,
@@ -7340,7 +7340,7 @@
   {
     "id": "team-hell-no",
     "name": "Team Hell No",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2012,
@@ -7396,7 +7396,7 @@
   {
     "id": "ftr",
     "name": "FTR",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2014,
@@ -7431,7 +7431,7 @@
   {
     "id": "edge-and-christian",
     "name": "Edge and Christian",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "Canada",
     "debutYear": 1998,
@@ -7464,7 +7464,7 @@
   {
     "id": "the-kings-of-wrestling",
     "name": "The Kings of Wrestling",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2005,
@@ -7480,7 +7480,7 @@
   {
     "id": "the-bar",
     "name": "The Bar",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2016,
@@ -7496,7 +7496,7 @@
   {
     "id": "top-flight",
     "name": "Top Flight",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2017,
@@ -7551,7 +7551,7 @@
   {
     "id": "diy",
     "name": "DIY",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2015,
@@ -7584,7 +7584,7 @@
   {
     "id": "the-outrunners",
     "name": "The Outrunners",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2021,
@@ -7600,7 +7600,7 @@
   {
     "id": "the-motor-city-machine-guns",
     "name": "The Motor City Machine Guns",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2005,
@@ -7633,7 +7633,7 @@
   {
     "id": "brawling-birds",
     "name": "Brawling Birds",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "United Kingdom",
     "debutYear": 2026,
@@ -7649,7 +7649,7 @@
   {
     "id": "the-boss-n-hug-connection",
     "name": "The Boss ’n’ Hug Connection",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "United States",
     "debutYear": 2018,
@@ -7665,7 +7665,7 @@
   {
     "id": "the-rock-n-sock-connection",
     "name": "The Rock ’n’ Sock Connection",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1999,
@@ -7851,7 +7851,7 @@
   {
     "id": "street-profits",
     "name": "Street Profits",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2016,
@@ -7867,7 +7867,7 @@
   {
     "id": "the-steiner-brothers",
     "name": "The Steiner Brothers",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1989,
@@ -7925,7 +7925,7 @@
   {
     "id": "the-usos",
     "name": "The Usos",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2009,
@@ -8012,7 +8012,7 @@
   {
     "id": "the-kabuki-warriors",
     "name": "The Kabuki Warriors",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "Japan",
     "debutYear": 2019,
@@ -8047,7 +8047,7 @@
   {
     "id": "the-bella-twins",
     "name": "The Bella Twins",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "United States",
     "debutYear": 2008,
@@ -8098,7 +8098,7 @@
   {
     "id": "pretty-deadly",
     "name": "Pretty Deadly",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United Kingdom",
     "debutYear": 2020,
@@ -8114,7 +8114,7 @@
   {
     "id": "the-war-raiders",
     "name": "The War Raiders",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2015,
@@ -8130,7 +8130,7 @@
   {
     "id": "awesome-truth",
     "name": "Awesome Truth",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2011,
@@ -8146,7 +8146,7 @@
   {
     "id": "fraxiom",
     "name": "Fraxiom",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2023,
@@ -8215,7 +8215,7 @@
   {
     "id": "the-iconics",
     "name": "The Iconics",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Female",
     "country": "Australia",
     "debutYear": 2018,
@@ -8301,7 +8301,7 @@
   {
     "id": "the-hardy-boyz",
     "name": "The Hardy Boyz",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1993,
@@ -8337,7 +8337,7 @@
   {
     "id": "the-mega-powers",
     "name": "The Mega Powers",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1987,
@@ -8370,7 +8370,7 @@
   {
     "id": "the-two-man-power-trip",
     "name": "The Two Man Power Trip",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2001,
@@ -8425,7 +8425,7 @@
   {
     "id": "the-brothers-of-destruction",
     "name": "The Brothers of Destruction",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1998,
@@ -8441,7 +8441,7 @@
   {
     "id": "the-legion-of-doom",
     "name": "The Legion of Doom",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1983,
@@ -8497,7 +8497,7 @@
   {
     "id": "harlem-heat",
     "name": "Harlem Heat",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1993,
@@ -8513,7 +8513,7 @@
   {
     "id": "the-apa",
     "name": "The APA",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 2000,
@@ -8529,7 +8529,7 @@
   {
     "id": "the-rockers",
     "name": "The Rockers",
-    "entityType": "tagTeam",
+    "entityType": "tag team",
     "gender": "Male",
     "country": "United States",
     "debutYear": 1988,
