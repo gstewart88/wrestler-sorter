@@ -7085,5 +7085,1494 @@
       "The Blade"
     ],
     "imageURL": "Unknown"
+  },
+  {
+    "id": "united-empire",
+    "name": "United Empire",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Japan",
+    "debutYear": 2020,
+    "debutPromotion": "NJPW",
+    "activeStatus": "Active",
+    "memberCount": 7,
+    "members": [
+      "Will Ospreay",
+      "Great-O-Khan",
+      "Jeff Cobb",
+      "Francesco Akira",
+      "TJP",
+      "HENARE",
+      "Callum Newman"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "aussie-open",
+    "name": "Aussie Open",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "Australia",
+    "debutYear": 2017,
+    "debutPromotion": "PWA Australia",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Kyle Fletcher",
+      "Mark Davis"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "suzuki-gun",
+    "name": "Suzuki-gun",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Japan",
+    "debutYear": 2011,
+    "debutPromotion": "NJPW",
+    "activeStatus": "Inactive",
+    "memberCount": 10,
+    "members": [
+      "Minoru Suzuki",
+      "Taichi",
+      "Zack Sabre Jr.",
+      "TAKA Michinoku",
+      "Yoshinobu Kanemaru",
+      "El Desperado",
+      "DOUKI",
+      "Lance Archer",
+      "Davey Boy Smith Jr.",
+      "Shelton Benjamin"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "dem-boys",
+    "name": "Dem Boys",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2002,
+    "debutPromotion": "Ring of Honor",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Jay Briscoe",
+      "Mark Briscoe"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-young-bucks",
+    "name": "The Young Bucks",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2008,
+    "debutPromotion": "PWG",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Matt Jackson",
+      "Nick Jackson"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-acclaimed",
+    "name": "The Acclaimed",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2020,
+    "debutPromotion": "AEW",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Max Caster",
+      "Anthony Bowens",
+      "Billy Gunn"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "time-splitters",
+    "name": "Time Splitters",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "Japan",
+    "debutYear": 2014,
+    "debutPromotion": "NJPW",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "KUSHIDA",
+      "Alex Shelley"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "best-friends",
+    "name": "Best Friends",
+    "entityType": "tagTeam",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2017,
+    "debutPromotion": "PWG",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Chuck Taylor",
+      "Trent Beretta",
+      "Orange Cassidy",
+      "Kris Statlander"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-conglomeration",
+    "name": "The Conglomeration",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2024,
+    "debutPromotion": "AEW",
+    "activeStatus": "Active",
+    "memberCount": 6,
+    "members": [
+      "Orange Cassidy",
+      "Kyle O'Reilly",
+      "Roderick Strong",
+      "Mark Briscoe",
+      "Willow Nightingale",
+      "Tomohiro Ishii"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "death-triangle",
+    "name": "Death Triangle",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2020,
+    "debutPromotion": "AEW",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "PAC",
+      "Penta",
+      "Rey Fenix"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-lucha-bros",
+    "name": "The Lucha Bros",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "Mexico",
+    "debutYear": 2016,
+    "debutPromotion": "PWG",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Penta",
+      "Rey Fenix"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-new-age-outlaws",
+    "name": "The New Age Outlaws",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1997,
+    "debutPromotion": "WWF",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Road Dogg",
+      "Billy Gunn"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-corporation",
+    "name": "The Corporation",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1998,
+    "debutPromotion": "WWF",
+    "activeStatus": "Inactive",
+    "memberCount": 6,
+    "members": [
+      "Vince McMahon",
+      "The Rock",
+      "Shane McMahon",
+      "Big Boss Man",
+      "Ken Shamrock",
+      "The Big Show"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "house-of-black",
+    "name": "House of Black",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2022,
+    "debutPromotion": "AEW",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Malakai Black",
+      "Brody King",
+      "Buddy Matthews",
+      "Julia Hart"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "team-hell-no",
+    "name": "Team Hell No",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2012,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Kane",
+      "Daniel Bryan"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-authority",
+    "name": "The Authority",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2013,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 7,
+    "members": [
+      "Triple H",
+      "Stephanie McMahon",
+      "Randy Orton",
+      "Kane",
+      "Seth Rollins",
+      "Jamie Noble",
+      "Joey Mercury"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-judgment-day",
+    "name": "The Judgment Day",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2022,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 5,
+    "members": [
+      "Roxanne Perez",
+      "Raquel Rodriguez",
+      "Liv Morgan",
+      "Dominik Mysterio",
+      "JD McDonagh"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "ftr",
+    "name": "FTR",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2014,
+    "debutPromotion": "NXT",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Dax Harwood",
+      "Cash Wheeler"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-inner-circle",
+    "name": "The Inner Circle",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2019,
+    "debutPromotion": "AEW",
+    "activeStatus": "Inactive",
+    "memberCount": 5,
+    "members": [
+      "Chris Jericho",
+      "Jake Hager",
+      "Sammy Guevara",
+      "Santana",
+      "Ortiz"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "edge-and-christian",
+    "name": "Edge and Christian",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "Canada",
+    "debutYear": 1998,
+    "debutPromotion": "WWF",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Edge",
+      "Christian Cage"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-brood",
+    "name": "The Brood",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1999,
+    "debutPromotion": "WWF",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Edge",
+      "Christian Cage",
+      "Gangrel"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-kings-of-wrestling",
+    "name": "The Kings of Wrestling",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2005,
+    "debutPromotion": "CZW",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Chris Hero",
+      "Claudio Castagnoli"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-bar",
+    "name": "The Bar",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2016,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Sheamus",
+      "Cesaro"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "top-flight",
+    "name": "Top Flight",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2017,
+    "debutPromotion": "AAW",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Dante Martin",
+      "Darius Martin"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "los-ingobernables-de-jap-n",
+    "name": "Los Ingobernables de Japón",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Japan",
+    "debutYear": 2015,
+    "debutPromotion": "NJPW",
+    "activeStatus": "Inactive",
+    "memberCount": 8,
+    "members": [
+      "Tetsuya Naito",
+      "EVIL",
+      "BUSHI",
+      "SANADA",
+      "Shingo Takagi",
+      "Hiromu Takahashi",
+      "Titan",
+      "Yota Tsuji"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "socal-uncensored",
+    "name": "SoCal Uncensored",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2017,
+    "debutPromotion": "ROH",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Christopher Daniels",
+      "Frankie Kazarian",
+      "Scorpio Sky"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "diy",
+    "name": "DIY",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2015,
+    "debutPromotion": "WWE NXT",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Johnny Gargano",
+      "Tommaso Ciampa"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-rascalz",
+    "name": "The Rascalz",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2018,
+    "debutPromotion": "Impact Wrestling",
+    "activeStatus": "Active",
+    "memberCount": 3,
+    "members": [
+      "Trey Miguel",
+      "Zachary Wentz",
+      "Wes Lee"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-outrunners",
+    "name": "The Outrunners",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2021,
+    "debutPromotion": "AEW",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Truth Magnum",
+      "Turbo Floyd"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-motor-city-machine-guns",
+    "name": "The Motor City Machine Guns",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2005,
+    "debutPromotion": "TNA",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Alex Shelley",
+      "Chris Sabin"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-new-day",
+    "name": "The New Day",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2014,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Kofi Kingston",
+      "Big E",
+      "Xavier Woods"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "brawling-birds",
+    "name": "Brawling Birds",
+    "entityType": "tagTeam",
+    "gender": "Female",
+    "country": "United Kingdom",
+    "debutYear": 2026,
+    "debutPromotion": "AEW",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Alex Windsor",
+      "Jamie Hayter"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-boss-n-hug-connection",
+    "name": "The Boss ’n’ Hug Connection",
+    "entityType": "tagTeam",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2018,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Sasha Banks",
+      "Bayley"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-rock-n-sock-connection",
+    "name": "The Rock ’n’ Sock Connection",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1999,
+    "debutPromotion": "WWF",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "The Rock",
+      "Mick Foley"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "cosmic-angels",
+    "name": "Cosmic Angels",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2020,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Active",
+    "memberCount": 5,
+    "members": [
+      "Tam Nakano",
+      "Natsupoi",
+      "Saori Anou",
+      "Waka Tsukiyama",
+      "Yuna Mizumori"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-riott-squad",
+    "name": "The Riott Squad",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2017,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Ruby Soho",
+      "Liv Morgan",
+      "Sarah Logan"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-outcasts",
+    "name": "The Outcasts",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2023,
+    "debutPromotion": "AEW",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Saraya",
+      "Toni Storm",
+      "Ruby Soho"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "donna-del-mondo",
+    "name": "Donna del Mondo",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2019,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Inactive",
+    "memberCount": 6,
+    "members": [
+      "Giulia",
+      "Maika",
+      "Syuri",
+      "Himeka",
+      "Natsupoi",
+      "Thekla"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "tokyo-cyber-squad",
+    "name": "Tokyo Cyber Squad",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2019,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Inactive",
+    "memberCount": 5,
+    "members": [
+      "Hana Kimura",
+      "Konami",
+      "Rina",
+      "Rei",
+      "Jungle Kyona"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "oedo-tai",
+    "name": "Oedo Tai",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2010,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Inactive",
+    "memberCount": 6,
+    "members": [
+      "Natsuko Tora",
+      "Starlight Kid",
+      "Momo Watanabe",
+      "Rina",
+      "Ruaka",
+      "Fukigen Death"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "stars",
+    "name": "STARS",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2019,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Active",
+    "memberCount": 6,
+    "members": [
+      "Mayu Iwatani",
+      "Koguma",
+      "Hanan",
+      "Hazuki",
+      "Saya Iida",
+      "Momo Kohgo"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "queen-s-quest",
+    "name": "Queen’s Quest",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2016,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Inactive",
+    "memberCount": 6,
+    "members": [
+      "Io Shirai",
+      "Utami Hayashishita",
+      "AZM",
+      "Saya Kamitani",
+      "Lady C",
+      "Hazuki"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "alpha-academy",
+    "name": "Alpha Academy",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2020,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 4,
+    "members": [
+      "Chad Gable",
+      "Otis",
+      "Maxxine Dupri",
+      "Akira Tozawa"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "street-profits",
+    "name": "Street Profits",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2016,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Montez Ford",
+      "Angelo Dawkins"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-steiner-brothers",
+    "name": "The Steiner Brothers",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1989,
+    "debutPromotion": "WCW",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Rick Steiner",
+      "Scott Steiner"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "tmdk",
+    "name": "TMDK",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Australia",
+    "debutYear": 2010,
+    "debutPromotion": "NOAH",
+    "activeStatus": "Active",
+    "memberCount": 6,
+    "members": [
+      "Mikey Nicholls",
+      "Shane Haste",
+      "Zack Sabre Jr.",
+      "Kosei Fujita",
+      "Ryohei Oiwa",
+      "Bad Dude Tito"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-bloodline",
+    "name": "The Bloodline",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2020,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 8,
+    "members": [
+      "Roman Reigns",
+      "Paul Heyman",
+      "Jey Uso",
+      "Jimmy Uso",
+      "Solo Sikoa",
+      "Tama Tonga",
+      "Tanga Loa",
+      "Jacob Fatu"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-usos",
+    "name": "The Usos",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2009,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Jey Uso",
+      "Jimmy Uso"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "imperium",
+    "name": "Imperium",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Germany",
+    "debutYear": 2019,
+    "debutPromotion": "WWE NXT UK",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Gunther",
+      "Ludwig Kaiser",
+      "Giovanni Vinci",
+      "Alexander Wolfe"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "british-strong-style",
+    "name": "British Strong Style",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United Kingdom",
+    "debutYear": 2016,
+    "debutPromotion": "PROGRESS",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Pete Dunne",
+      "Tyler Bate",
+      "Trent Seven"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-league-of-nations",
+    "name": "The League of Nations",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2015,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Sheamus",
+      "Rusev",
+      "Alberto Del Rio",
+      "Wade Barrett"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-vision",
+    "name": "The Vision",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2025,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 4,
+    "members": [
+      "Seth Rollins",
+      "Bron Breakker",
+      "Bronson Reed",
+      "Paul Heyman"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-kabuki-warriors",
+    "name": "The Kabuki Warriors",
+    "entityType": "tagTeam",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2019,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Asuka",
+      "Kairi Sane"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "damage-ctrl",
+    "name": "Damage CTRL",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2022,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 5,
+    "members": [
+      "Bayley",
+      "Iyo Sky",
+      "Dakota Kai",
+      "Kairi Sane",
+      "Asuka"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-bella-twins",
+    "name": "The Bella Twins",
+    "entityType": "tagTeam",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2008,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Nikki Bella",
+      "Brie Bella"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-straight-edge-society",
+    "name": "The Straight Edge Society",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2009,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "CM Punk",
+      "Luke Gallows",
+      "Serena Deeb",
+      "Joey Mercury"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "3mb",
+    "name": "3MB",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2012,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Heath Slater",
+      "Jinder Mahal",
+      "Drew McIntyre"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "pretty-deadly",
+    "name": "Pretty Deadly",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United Kingdom",
+    "debutYear": 2020,
+    "debutPromotion": "WWE NXT UK",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Elton Prince",
+      "Kit Wilson"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-war-raiders",
+    "name": "The War Raiders",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2015,
+    "debutPromotion": "ROH",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Erik",
+      "Ivar"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "awesome-truth",
+    "name": "Awesome Truth",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2011,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "The Miz",
+      "R-Truth"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "fraxiom",
+    "name": "Fraxiom",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2023,
+    "debutPromotion": "WWE NXT",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Axiom",
+      "Nathan Frazer"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "evolution",
+    "name": "Evolution",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2003,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Triple H",
+      "Ric Flair",
+      "Batista",
+      "Randy Orton"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "legacy",
+    "name": "Legacy",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2008,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Randy Orton",
+      "Cody Rhodes",
+      "Ted DiBiase Jr."
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-wyatt-family",
+    "name": "The Wyatt Family",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2012,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 4,
+    "members": [
+      "Bray Wyatt",
+      "Luke Harper",
+      "Erick Rowan",
+      "Braun Strowman"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-iconics",
+    "name": "The Iconics",
+    "entityType": "tagTeam",
+    "gender": "Female",
+    "country": "Australia",
+    "debutYear": 2018,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Cassie Lee",
+      "Jessie McKay"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "fatal-influence",
+    "name": "Fatal Influence",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "United States",
+    "debutYear": 2024,
+    "debutPromotion": "WWE NXT",
+    "activeStatus": "Active",
+    "memberCount": 3,
+    "members": [
+      "Jacy Jayne",
+      "Lainey Reid",
+      "Fallon Henley"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "neo-genesis",
+    "name": "Neo Genesis",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2024,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Active",
+    "memberCount": 5,
+    "members": [
+      "Starlight Kid",
+      "Mei Seira",
+      "AZM",
+      "Suzu Suzuki",
+      "Miyu Amasaki"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "god-s-eye",
+    "name": "God’s Eye",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2021,
+    "debutPromotion": "STARDOM",
+    "activeStatus": "Active",
+    "memberCount": 5,
+    "members": [
+      "Syuri",
+      "Konami",
+      "Maika",
+      "Sareee",
+      "Nanami"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "itoh-respect-army",
+    "name": "Itoh Respect Army",
+    "entityType": "faction",
+    "gender": "Female",
+    "country": "Japan",
+    "debutYear": 2019,
+    "debutPromotion": "TJPW",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Maki Itoh"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-hardy-boyz",
+    "name": "The Hardy Boyz",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1993,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 2,
+    "members": [
+      "Matt Hardy",
+      "Jeff Hardy"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-946",
+    "name": "The 946",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 2026,
+    "debutPromotion": "WWE",
+    "activeStatus": "Active",
+    "memberCount": 6,
+    "members": [
+      "Royce Keys",
+      "Bronco Nima",
+      "Lucien Price",
+      "Carmelo Hayes",
+      "Cruz Montana",
+      "Jaida Parker"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-mega-powers",
+    "name": "The Mega Powers",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1987,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Hulk Hogan",
+      "Randy Savage"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-nwo",
+    "name": "The NWO",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1996,
+    "debutPromotion": "WCW",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Hulk Hogan",
+      "Scott Hall",
+      "Kevin Nash"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-two-man-power-trip",
+    "name": "The Two Man Power Trip",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2001,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Stone Cold Steve Austin",
+      "Triple H"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-nation-of-domination",
+    "name": "The Nation of Domination",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1996,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 6,
+    "members": [
+      "Faarooq",
+      "The Rock",
+      "Mark Henry",
+      "DLo Brown",
+      "Kama Mustafa",
+      "Ahmed Johnson"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-hart-foundation",
+    "name": "The Hart Foundation",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "Canada",
+    "debutYear": 1997,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 5,
+    "members": [
+      "Bret Hart",
+      "Owen Hart",
+      "Jim Neidhart",
+      "Davey Boy Smith",
+      "Brian Pillman"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-brothers-of-destruction",
+    "name": "The Brothers of Destruction",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1998,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "The Undertaker",
+      "Kane"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-legion-of-doom",
+    "name": "The Legion of Doom",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1983,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Road Warrior Hawk",
+      "Road Warrior Animal"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-wolfpack",
+    "name": "The Wolfpack",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1998,
+    "debutPromotion": "WCW",
+    "activeStatus": "Inactive",
+    "memberCount": 5,
+    "members": [
+      "Kevin Nash",
+      "Sting",
+      "Scott Hall",
+      "Randy Savage",
+      "Konnan"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-dangerous-alliance",
+    "name": "The Dangerous Alliance",
+    "entityType": "faction",
+    "gender": "Mixed",
+    "country": "United States",
+    "debutYear": 1991,
+    "debutPromotion": "WCW",
+    "activeStatus": "Inactive",
+    "memberCount": 7,
+    "members": [
+      "Paul E. Dangerously",
+      "Rick Rude",
+      "Arn Anderson",
+      "Larry Zbyszko",
+      "Steve Austin",
+      "Bobby Eaton",
+      "Madusa"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "harlem-heat",
+    "name": "Harlem Heat",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1993,
+    "debutPromotion": "WCW",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Booker T",
+      "Stevie Ray"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-apa",
+    "name": "The APA",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 2000,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Bradshaw",
+      "Faarooq"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-rockers",
+    "name": "The Rockers",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1988,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Shawn Michaels",
+      "Marty Jannetty"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "too-cool",
+    "name": "Too Cool",
+    "entityType": "faction",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1999,
+    "debutPromotion": "WWE",
+    "activeStatus": "Inactive",
+    "memberCount": 3,
+    "members": [
+      "Scotty 2 Hotty",
+      "Grandmaster Sexay",
+      "Rikishi"
+    ],
+    "imageURL": "Unknown"
+  },
+  {
+    "id": "the-dudley-boyz",
+    "name": "The Dudley Boyz",
+    "entityType": "tagTeam",
+    "gender": "Male",
+    "country": "United States",
+    "debutYear": 1996,
+    "debutPromotion": "ECW",
+    "activeStatus": "Inactive",
+    "memberCount": 2,
+    "members": [
+      "Bubba Ray Dudley",
+      "D-Von Dudley"
+    ],
+    "imageURL": "Unknown"
   }
 ]
