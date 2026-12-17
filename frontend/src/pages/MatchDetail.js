@@ -155,7 +155,7 @@ export default function MatchDetail() {
     );
   }
 
-  const src = `${IMAGES_CDN}/${(match.imageURL || '').replace(/^\/+/, '')}`;
+  const src = `${IMAGES_CDN}/images/${(match.imageURL || '').replace(/^\/+/, '')}`;
 
   const infoValue = (v) => (v === undefined || v === null || v === '' ? '—' : String(v));
 

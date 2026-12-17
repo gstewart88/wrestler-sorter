@@ -46,7 +46,7 @@ function sameValue(a, b) {
 }
 
 function wrestlerImage(entity) {
-  return `${IMAGES_CDN}/${(entity.imageURL || '').replace(/^\/+/, '')}?v=${IMAGE_VERSION}`;
+  return `${IMAGES_CDN}/thumbs/${(entity.imageURL || '').replace(/^\/+/, '')}?v=${IMAGE_VERSION}`;
 }
 
 const countryCodes = {

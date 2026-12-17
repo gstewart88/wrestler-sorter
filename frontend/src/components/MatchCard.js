@@ -5,7 +5,7 @@ import './MatchCard.scss';
 import { IMAGES_CDN } from '../config';
 
 export default function MatchCard({ match }) {
-  const src = `${IMAGES_CDN}/${(match.imageURL || '').replace(/^\/+/, '')}`;
+  const src = `${IMAGES_CDN}/images/${(match.imageURL || '').replace(/^\/+/, '')}`;
 
   return (
     <article className="mp-match-card match-card--compact" aria-labelledby={`match-title-${match.id}`}>
