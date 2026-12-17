@@ -775,7 +775,7 @@
   {
     "name": "Mara Sade",
     "company": "AEW",
-    "imageURL": "MaraSadeAEW.webp",
+    "imageURL": "MaraSadeTNA.webp",
     "division": "Women's",
     "bio":""
   },
@@ -843,9 +843,9 @@
     "bio":""
   },
   {
-    "name": "Rachel Ellering",
+    "name": "Rachael Ellering",
     "company": "AEW",
-    "imageURL": "RachelElleringAEW.webp",
+    "imageURL": "RachaelElleringAEW.webp",
     "division": "Women's",
     "bio":""
   },
