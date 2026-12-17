@@ -17,6 +17,7 @@ export default function Header() {
   ];
   const [currentQuote, setCurrentQuote] = useState('');
   const [showQuote, setShowQuote]       = useState(false);
+  const [menuOpen, setMenuOpen]         = useState(false);
 
   const handleLogoClick = () => {
     const pick = quotes[Math.floor(Math.random() * quotes.length)];
@@ -38,16 +39,28 @@ export default function Header() {
   <header className="page-header d-flex justify-content-between align-items-center px-3 py-2">
 
     <div className="header-left d-flex align-items-center">
+      <button
+        type="button"
+        className="mobile-menu-toggle"
+        aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+        aria-expanded={menuOpen}
+        aria-controls="primary-navigation"
+        onClick={() => setMenuOpen(open => !open)}
+      >
+        <span />
+        <span />
+        <span />
+      </button>
       <picture>
         <source srcSet={siteLogoLight} media="(prefers-color-scheme: dark)" />
         <img src={siteLogoDark} alt="Fave Five" className="site-logo" />
       </picture>
 
-      <nav className="navMenu" role="navigation" aria-label="Primary">
-        <Link to="/" className="nav-link" onClick={handleHomeClick}>Home</Link>
-        <Link to="/promotions" className="nav-link">Promotions</Link>
-        <Link to="/matches" className="nav-link">Matches</Link>
-        <Link to="/wrestle" className="nav-link">Wrestle</Link>
+      <nav id="primary-navigation" className={`navMenu ${menuOpen ? 'is-open' : ''}`} role="navigation" aria-label="Primary">
+        <Link to="/" className="nav-link" onClick={e => { handleHomeClick(e); setMenuOpen(false); }}>Home</Link>
+        <Link to="/promotions" className="nav-link" onClick={() => setMenuOpen(false)}>Promotions</Link>
+        <Link to="/matches" className="nav-link" onClick={() => setMenuOpen(false)}>Matches</Link>
+        <Link to="/wrestle" className="nav-link" onClick={() => setMenuOpen(false)}>Wrestle</Link>
         <span className="dot" aria-hidden="true" />
       </nav>
     </div>
